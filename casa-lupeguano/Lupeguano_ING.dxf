@@ -489,7 +489,7 @@ $SKPOLY
   9
 $TDCREATE
  40
-2461386.8134375
+2461386.992395833
   9
 $TDUCREATE
  40
@@ -497,7 +497,7 @@ $TDUCREATE
   9
 $TDUPDATE
  40
-2461386.8143287036
+2461386.9932523146
   9
 $TDUUPDATE
  40
@@ -929,11 +929,11 @@ $PSTYLEMODE
   9
 $FINGERPRINTGUID
   2
-{25129E0C-20CA-4B77-85DC-C59F23356425}
+{8969BF1B-763A-40D2-8AB7-891272B88CCB}
   9
 $VERSIONGUID
   2
-{566793AB-FBDC-43CC-BA86-D4234B5026FB}
+{FB239EAB-BC7D-4831-A2F9-814A91CAC0C8}
   9
 $EXTNAMES
 290
@@ -38695,7 +38695,7 @@ AcDbText
  40
 2.0
   1
-Generado 11-12-2026 19:32 · código v100
+Generado 11-12-2026 23:50 · código v100
   7
 ROTULO
  72
@@ -46681,7 +46681,7 @@ AcDbText
  40
 2.0
   1
-Generado 11-12-2026 19:32 · código v100
+Generado 11-12-2026 23:50 · código v100
   7
 ROTULO
  72
@@ -59861,7 +59861,7 @@ AcDbText
  40
 2.0
   1
-Generado 11-12-2026 19:32 · código v100
+Generado 11-12-2026 23:50 · código v100
   7
 ROTULO
  72
@@ -77629,7 +77629,7 @@ AcDbText
  40
 2.0
   1
-Generado 11-12-2026 19:32 · código v100
+Generado 11-12-2026 23:50 · código v100
   7
 ROTULO
  72
@@ -94789,7 +94789,7 @@ AcDbText
  40
 2.0
   1
-Generado 11-12-2026 19:32 · código v100
+Generado 11-12-2026 23:50 · código v100
   7
 ROTULO
  72
@@ -107425,7 +107425,7 @@ AcDbText
  40
 2.0
   1
-Generado 11-12-2026 19:32 · código v100
+Generado 11-12-2026 23:50 · código v100
   7
 ROTULO
  72
@@ -134479,7 +134479,7 @@ AcDbText
  40
 2.0
   1
-Generado 11-12-2026 19:32 · código v100
+Generado 11-12-2026 23:50 · código v100
   7
 ROTULO
  72
@@ -141497,7 +141497,7 @@ AcDbText
  40
 2.0
   1
-Generado 11-12-2026 19:32 · código v100
+Generado 11-12-2026 23:50 · código v100
   7
 ROTULO
  72
@@ -147595,7 +147595,7 @@ AcDbText
  40
 2.0
   1
-Generado 11-12-2026 19:32 · código v100
+Generado 11-12-2026 23:50 · código v100
   7
 ROTULO
  72
@@ -174251,7 +174251,7 @@ AcDbText
  40
 2.0
   1
-Generado 11-12-2026 19:32 · código v100
+Generado 11-12-2026 23:50 · código v100
   7
 ROTULO
  72
@@ -207535,7 +207535,7 @@ AcDbText
  40
 2.0
   1
-Generado 11-12-2026 19:32 · código v100
+Generado 11-12-2026 23:50 · código v100
   7
 ROTULO
  72
@@ -228569,7 +228569,7 @@ AcDbText
  40
 2.0
   1
-Generado 11-12-2026 19:32 · código v100
+Generado 11-12-2026 23:50 · código v100
   7
 ROTULO
  72
@@ -246643,7 +246643,7 @@ AcDbText
  40
 2.0
   1
-Generado 11-12-2026 19:32 · código v100
+Generado 11-12-2026 23:50 · código v100
   7
 ROTULO
  72
@@ -924497,7 +924497,7 @@ AcDbText
  40
 2.0
   1
-Generado 11-12-2026 19:32 · código v100
+Generado 11-12-2026 23:50 · código v100
   7
 ROTULO
  72
@@ -928379,7 +928379,7 @@ DictionaryVariables
 280
 0
   1
-1.4.5 @ 2026-12-11T22:31:21.292426+00:00
+1.4.5 @ 2026-12-12T02:49:03.277473+00:00
   0
 VISUALSTYLE
   5
@@ -930883,7 +930883,7 @@ DictionaryVariables
 280
 0
   1
-1.4.5 @ 2026-12-11T22:32:38.818287+00:00
+1.4.5 @ 2026-12-12T02:50:17.115743+00:00
   0
 ENDSEC
   0
