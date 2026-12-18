@@ -1,0 +1,10 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Arq2 · 5 pisos: recorrido de diseño</title>
+<style>*{box-sizing:border-box}html,body{height:100%}body{margin:0;display:flex;flex-direction:column;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#1f2937;background:#f8fafc}
+header{display:flex;flex-wrap:wrap;align-items:center;gap:4px 18px;padding:8px 16px 0;border-bottom:1px solid #e2e8f0;background:#fff}header a{color:#1e3a5f;font-size:13px}
+nav{display:flex;gap:4px;overflow-x:auto}button{font:inherit;font-size:14px;min-height:44px;padding:4px 14px;border:0;border-bottom:3px solid transparent;background:none;color:#64748b;cursor:pointer;white-space:nowrap}button.on{color:#1e3a5f;border-color:#1e3a5f;font-weight:600}
+.pdf{margin-left:auto;font-size:13px}iframe{flex:1;width:100%;border:0;min-height:0}</style></head><body>
+<header><a href="./">← Etapa 1</a><nav><button data-k="arq2a">Arq2a · zona 3, suelo C</button><button data-k="arq2b">Arq2b · zona 2, suelo B</button></nav><a class="pdf" id="pdf" download>Descargar PDF</a></header>
+<iframe id="f" title="Recorrido de diseño"></iframe>
+<script>{const P={arq2a:'Recorrido_Diseno_Arq2a_ZS3_SC.pdf',arq2b:'Recorrido_Diseno_Arq2b_ZSII_SB.pdf'},B=[...document.querySelectorAll('button')];
+const ver=k=>{if(!P[k])k='arq2a';for(const b of B)b.classList.toggle('on',b.dataset.k===k);document.getElementById('f').src=k+'.html';document.getElementById('pdf').href=P[k]};
+for(const b of B)b.onclick=()=>{history.replaceState(null,'','#'+b.dataset.k);ver(b.dataset.k)};ver(location.hash.slice(1))}</script></body></html>
